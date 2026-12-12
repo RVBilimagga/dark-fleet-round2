@@ -1,0 +1,10 @@
+data/
+feats/
+preds/
+subs/
+data_clean/
+submission.csv
+executed_submission.ipynb
+*.py
+.ipynb_checkpoints/
+__pycache__/
